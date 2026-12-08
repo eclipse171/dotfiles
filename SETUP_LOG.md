@@ -90,6 +90,12 @@ zsh claude/setup.sh           # ~/.claude/CLAUDE.md と ~/.claude/settings.json 
 |---|---|
 | Bambu Studio を Brewfile でインストールし、Dock の ideaMaker の次に追加 | `Brewfile` + `macos/dock-apps.txt` |
 
+### 2026-12-08
+
+| 作業 | スクリプト |
+|---|---|
+| Steam を Brewfile でインストール（Dock には置かない。初回起動時の本体のダウンロードとログインは手動） | `Brewfile` |
+
 ## スクリプトにできないもの
 
 - **ウィジェットの配置（どのウィジェットをどこに置くか）**
