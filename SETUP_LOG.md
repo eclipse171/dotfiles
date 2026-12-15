@@ -96,6 +96,12 @@ zsh claude/setup.sh           # ~/.claude/CLAUDE.md と ~/.claude/settings.json 
 |---|---|
 | Steam を Brewfile でインストール（Dock には置かない。初回起動時の本体のダウンロードとログインは手動） | `Brewfile` |
 
+### 2026-12-15
+
+| 作業 | スクリプト |
+|---|---|
+| leaf と QLMarkdown を Brewfile でインストール（QLMarkdown は初回のみ手動で起動） | `Brewfile` |
+
 ## スクリプトにできないもの
 
 - **ウィジェットの配置（どのウィジェットをどこに置くか）**
